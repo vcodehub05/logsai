@@ -1,0 +1,30 @@
+1. Fetch logs 
+2. Give it to AI
+3. Parse Response
+4. Send it to user
+
+Fetch logs :-
+1. Logs Data or log file
+
+Give it to AI :-
+1. Write a prompt with all requirement
+2. make api call to chatgpt/gemini/claude/grok with logs data and prompt
+
+Parse Response :-
+1. Parse the response and format it
+   1.1 Ask from user -> type of logs
+   1.2 General Logs (we create logs or depend on ai response)
+
+Send it to user -
+-> git it as json response
+
+Research :- 
+-> API requirement to call ai agents like (chatgpt/gemini/claude/grok) like key, prompting, free credits
+   which is best for our purpose
+-> Understanding of logs 
+   - application logs
+   - db logs
+-> prompt engineering
+-> response from AI
+
+tech stack - Gin, logging - Zero log, k8s
